@@ -1,0 +1,6 @@
+{
+  "name": "Folio",
+  "description": "Gestor de archivos con estilo iOS Liquid Glass, recientes ordenados por días, carpetas y filtros personalizables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

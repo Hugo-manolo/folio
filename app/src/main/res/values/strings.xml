@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Folio</string>
+    <string name="tab_files">Archivos</string>
+    <string name="tab_folders">Carpetas</string>
+    <string name="tab_search">Buscar</string>
+    <string name="menu_more">Más opciones</string>
+    <string name="menu_interface">Interfaz</string>
+    <string name="menu_settings">Ajustes</string>
+    <string name="back">Atrás</string>
+    <string name="close">Cerrar</string>
+    <string name="search_placeholder">Buscar archivos y carpetas</string>
+    <string name="empty_files_title">Sin archivos visibles</string>
+    <string name="empty_files_desc">Importa archivos, vincula una carpeta del dispositivo o ajusta los filtros.</string>
+    <string name="empty_folder_title">Carpeta vacía</string>
+    <string name="empty_folder_desc">Crea una subcarpeta o importa un archivo aquí.</string>
+    <string name="empty_search_title">Sin resultados</string>
+    <string name="empty_search_desc">Prueba con otro nombre, extensión o carpeta.</string>
+    <string name="link_folder">Vincular carpeta del dispositivo</string>
+    <string name="import_file">Importar archivo</string>
+    <string name="new_folder">Nueva carpeta</string>
+    <string name="reset_filters">Mostrar todo</string>
+    <string name="hide_all_filters">Ocultar todo</string>
+    <string name="confirm">Confirmar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="rename">Renombrar</string>
+    <string name="share">Compartir</string>
+    <string name="open">Abrir</string>
+    <string name="details">Información</string>
+    <string name="create">Crear</string>
+</resources>
